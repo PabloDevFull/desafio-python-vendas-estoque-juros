@@ -1,0 +1,2 @@
+# Nenhuma dependência externa necessária para este projeto
+# Os 3 scripts usam apenas bibliotecas padrão do Python
